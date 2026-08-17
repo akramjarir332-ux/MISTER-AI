@@ -1,0 +1,6 @@
+{
+  "name": "Mister AI Video",
+  "description": "منصة احترافية لتوليد الفيديوهات بالذكاء الاصطناعي من النصوص والصور مع ميزة تقسيم القصص إلى مشاهد وانتقالات وصوت وترجمة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
